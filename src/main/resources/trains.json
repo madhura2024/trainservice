@@ -1,0 +1,56 @@
+[
+  {
+    "trainId": "T123",
+    "trainName": "Rajdhani Express",
+    "source": "Delhi",
+    "destination": "Mumbai",
+    "departureTime": "10:00 AM",
+    "totalSeats": 120,
+    "availableSeats": 120
+  },
+  {
+    "trainId": "T124",
+    "trainName": "Shatabdi Express",
+    "source": "Chennai",
+    "destination": "Bangalore",
+    "departureTime": "2:30 PM",
+    "totalSeats": 100,
+    "availableSeats": 100
+  },
+  {
+    "trainId": "T125",
+    "trainName": "Duronto Express",
+    "source": "Kolkata",
+    "destination": "Delhi",
+    "departureTime": "6:00 AM",
+    "totalSeats": 110,
+    "availableSeats": 110
+  },
+  {
+    "trainId": "T126",
+    "trainName": "Garib Rath",
+    "source": "Hyderabad",
+    "destination": "Visakhapatnam",
+    "departureTime": "9:15 PM",
+    "totalSeats": 80,
+    "availableSeats": 80
+  },
+  {
+    "trainId": "T127",
+    "trainName": "Intercity Express",
+    "source": "Pune",
+    "destination": "Mumbai",
+    "departureTime": "7:45 AM",
+    "totalSeats": 90,
+    "availableSeats": 90
+  },
+  {
+    "trainId": "T128",
+    "trainName": "Goa Express",
+    "source": "Goa",
+    "destination": "Delhi",
+    "departureTime": "4:00 PM",
+    "totalSeats": 130,
+    "availableSeats": 130
+  }
+]
